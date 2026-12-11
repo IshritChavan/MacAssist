@@ -39,3 +39,7 @@ return function(ctx)
   }
 end
 ```
+
+## Troubleshooting
+
+**Hotkeys do nothing:** Hammerspoon needs Accessibility permission. Open the Hammerspoon Console (🪟 → Open Console) and run `hs.accessibilityState()`. If it prints `false`, go to System Settings → Privacy & Security → Accessibility and turn Hammerspoon on. If it's already on, remove it with **−**, add it back with **+**, then restart Hammerspoon.

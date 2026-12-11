@@ -5,6 +5,7 @@ return function(ctx)
   local f = {
     id = "minimizeToDock",
     title = "Minimise to Dock",
+    description = "Minimises the current window into the Dock, even when Stage Manager is on.",
     hotkey = { {"cmd", "alt"}, "m" },
     enabledByDefault = true,
     stageManagerOffDelay = 0.4,     -- raise if window still goes to the side strip
