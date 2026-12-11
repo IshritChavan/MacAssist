@@ -4,6 +4,7 @@ return function(ctx)
 
   local f = {
     id = "minimizeToDock",
+    category = "Windows",
     title = "Minimise to Dock",
     description = "Minimises the current window into the Dock, even when Stage Manager is on.",
     hotkey = { {"cmd", "alt"}, "m" },
