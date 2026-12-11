@@ -104,3 +104,7 @@ end
 **Hotkeys do nothing:** Hammerspoon needs Accessibility permission. Open the Console (🪟 → Open Console) and run `hs.accessibilityState()`. If it prints `false`, go to System Settings → Privacy & Security → Accessibility and turn Hammerspoon on. If it's already on, remove it with **−**, add it back with **+**, then restart Hammerspoon.
 
 **A feature doesn't work:** 🪟 → Open Console shows an error for any feature that failed. The others keep working.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
