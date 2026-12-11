@@ -1,4 +1,4 @@
-# WindowAssist
+# MacAssist
 
 Small fixes for everyday macOS window annoyances, packaged as a [Hammerspoon](https://www.hammerspoon.org) Spoon.
 
@@ -14,17 +14,17 @@ Turn features on or off from the 🪟 menu in the menu bar. Your choices are sav
 ## Setup
 
 1. `brew install --cask hammerspoon`, then allow it in System Settings → Privacy & Security → Accessibility.
-2. Put `WindowAssist.spoon` in `~/.hammerspoon/Spoons/`.
+2. Put `MacAssist.spoon` in `~/.hammerspoon/Spoons/`.
 3. Add to `~/.hammerspoon/init.lua`:
    ```lua
-   hs.loadSpoon("WindowAssist")
-   spoon.WindowAssist:start()
+   hs.loadSpoon("MacAssist")
+   spoon.MacAssist:start()
    ```
 4. Reload Hammerspoon.
 
 ## Adding a feature
 
-Drop a new file in `WindowAssist.spoon/features/`. It shows up in the menu automatically:
+Drop a new file in `MacAssist.spoon/features/`. It shows up in the menu automatically:
 
 ```lua
 return function(ctx)

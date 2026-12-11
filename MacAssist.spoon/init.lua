@@ -1,6 +1,6 @@
 local obj = {}
 obj.__index = obj
-obj.name = "WindowAssist"
+obj.name = "MacAssist"
 obj.version = "0.4.0"
 obj.features = {}
 
@@ -17,7 +17,7 @@ local ctx = {
   stageManager = dofile(spoonPath .. "lib/stageManager.lua"),
 }
 
-local function settingKey(id) return "WindowAssist." .. id end
+local function settingKey(id) return "MacAssist." .. id end
 
 -- Turn a hotkey spec like { {"cmd","alt"}, "m" } into "⌥⌘M"
 local symbols = { ctrl = "⌃", alt = "⌥", shift = "⇧", cmd = "⌘" }
@@ -53,7 +53,7 @@ function obj:loadFeatures()
       if saved == nil then f.enabled = (f.enabledByDefault ~= false) else f.enabled = saved end
       table.insert(self.features, f)
     else
-      print("WindowAssist: couldn't load " .. file .. ": " .. tostring(f))
+      print("MacAssist: couldn't load " .. file .. ": " .. tostring(f))
     end
   end
 end
@@ -87,15 +87,15 @@ function obj:showHelp()
   end
   table.insert(lines, "Turn features on or off by clicking them in the 🪟 menu.")
   hs.focus()
-  hs.dialog.blockAlert("WindowAssist " .. self.version, table.concat(lines, "\n\n"), "OK")
+  hs.dialog.blockAlert("MacAssist " .. self.version, table.concat(lines, "\n\n"), "OK")
 end
 
 function obj:buildMenu()
   self.menu = hs.menubar.new()
   self.menu:setTitle("🪟")
-  self.menu:setTooltip("WindowAssist")
+  self.menu:setTooltip("MacAssist")
   self.menu:setMenu(function()
-    local items = { { title = "WindowAssist " .. obj.version, disabled = true }, { title = "-" } }
+    local items = { { title = "MacAssist " .. obj.version, disabled = true }, { title = "-" } }
     for _, f in ipairs(self.features) do
       local title = f.title
       if f._keyLabel then title = title .. "     " .. f._keyLabel end
